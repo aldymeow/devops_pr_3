@@ -1,18 +1,21 @@
 # Первоначальная настройка Git.
 Добавляем пользователя
 
-<img width="591" height="110" alt="image" src="https://github.com/user-attachments/assets/2779af97-f2df-43d4-b9d0-9bc56e3b2195" />
+<img width="412" height="81" alt="image" src="https://github.com/user-attachments/assets/22093940-5b17-40a4-ae7f-167af14330c1" />
+
 
 # Инициализация Git-репозитория
 
 Создаем папку и переходим в нее
 
-<img width="243" height="107" alt="image" src="https://github.com/user-attachments/assets/4f63d636-94a4-4f21-aff1-d60445c4a328" />
+<img width="235" height="75" alt="image" src="https://github.com/user-attachments/assets/d9d84032-0ceb-4124-b041-6ddd6418da59" />
+
 
 
 Создаем репозиторий с название PR2 на github
 
-<img width="941" height="409" alt="изображение" src="https://github.com/user-attachments/assets/8554d2d3-c8d9-4308-9f0d-cb2514fa8a4e" />
+<img width="1292" height="441" alt="image" src="https://github.com/user-attachments/assets/9766882d-40d6-435e-9f57-900bc8c5e643" />
+
 
 Инициализируем локальный репозиторий и подключи к GitHub
 
@@ -21,7 +24,8 @@ git init
 git remote add origin https://github.com/Yaroslavka102741703/PR2.git
 ```
 
-<img width="689" height="113" alt="image" src="https://github.com/user-attachments/assets/9f978982-23a8-4359-8b09-21ce36e631dd" />
+<img width="425" height="90" alt="image" src="https://github.com/user-attachments/assets/c8ab73fb-3992-4652-a008-c27652de2ea2" />
+
 
 
 # Создадим начальный коммит в ветку master:
@@ -34,7 +38,8 @@ git commit -m "Initial commit"
 git push -u origin master
 ```
 
-<img width="819" height="517" alt="image" src="https://github.com/user-attachments/assets/cc7571cd-af81-4a9d-bdef-ac5366f8e0b8" />
+<img width="524" height="401" alt="image" src="https://github.com/user-attachments/assets/ff3aa156-4108-4099-947f-be4feb274a22" />
+
 
 
 # Создаем ветку feature/TASK-123 от master
@@ -71,7 +76,8 @@ git commit -m "Update info: add line 2"
 
 
 
-<img width="982" height="791" alt="image" src="https://github.com/user-attachments/assets/c2b05c3e-1d63-477c-ba55-7e44563dc9d4" />
+<img width="560" height="970" alt="image" src="https://github.com/user-attachments/assets/c5c82611-c2a0-453a-9cc9-b2443b75532d" />
+
 
 
 # Создаем ветку bugfix/TASK-3321 от master
@@ -91,7 +97,8 @@ echo "Email: aldy.meow@yandex.ru" >> info.txt
 ```
 
 
-<img width="546" height="206" alt="image" src="https://github.com/user-attachments/assets/fbf93f22-84ae-43dc-8753-0502ed0f9931" />
+<img width="360" height="126" alt="image" src="https://github.com/user-attachments/assets/2f7c813e-f565-4b65-ac99-9a466150dd84" />
+
 
 
 ---
@@ -123,12 +130,14 @@ echo "ВРЕМЕННЫЕ ИЗМЕНЕНИЯ" >> info.txt
 git stash
 ```
 
-<img width="956" height="142" alt="image" src="https://github.com/user-attachments/assets/87ec9028-5c30-47b9-bba9-def7bf619932" />
+<img width="572" height="122" alt="image" src="https://github.com/user-attachments/assets/a3f629c9-7e87-4648-98c5-9e8538d30f96" />
+
 
 
 Переключаемся на feature/TASK-123, смотрим файлы:
 
-<img width="482" height="194" alt="image" src="https://github.com/user-attachments/assets/6d0d41f4-157c-4156-a201-2c5d60bffaac" />
+<img width="400" height="144" alt="image" src="https://github.com/user-attachments/assets/4b1f6132-9c9b-4e9f-a8f1-8291bf366e09" />
+
 
 
 
@@ -145,7 +154,8 @@ git stash pop
 cat info.txt
 ```
 
-<img width="698" height="450" alt="image" src="https://github.com/user-attachments/assets/4165c2cd-c691-42e8-a0e8-91cabb11f235" />
+<img width="557" height="283" alt="image" src="https://github.com/user-attachments/assets/63955c5e-c93e-44be-9440-5e5e23773541" />
+
 
 
 Теперь можно закоммитить эти изменения
@@ -163,7 +173,8 @@ git push -u origin feature/TASK-123
 git push -u origin bugfix/TASK-3321
 ```
 
-<img width="827" height="643" alt="image" src="https://github.com/user-attachments/assets/6b418450-834d-4437-8d39-bc214b5561df" />
+<img width="555" height="366" alt="image" src="https://github.com/user-attachments/assets/7c249a2d-ece4-4759-8db6-cd1ac3d06e82" />
+
 
 
 # Сливаем в мастер
@@ -189,12 +200,14 @@ nano info.txt
 ```
 
 
-<img width="432" height="372" alt="image" src="https://github.com/user-attachments/assets/c4c7c1a6-440f-4659-abea-d46b1d0c5f2b" />
+<img width="224" height="135" alt="image" src="https://github.com/user-attachments/assets/fae6502d-de48-4329-8d0f-aa5f69d72690" />
+
 
 
 В ручную удаляем конфликтующие строки
 
-<img width="347" height="184" alt="image" src="https://github.com/user-attachments/assets/380794a8-8029-48b4-bd0e-1ae1ab8ceebd" />
+<img width="216" height="117" alt="image" src="https://github.com/user-attachments/assets/01e1d125-0e5e-4fad-84ba-88697d859059" />
+
 
 
 ```bash
